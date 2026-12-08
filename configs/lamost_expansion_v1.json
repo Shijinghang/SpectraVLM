@@ -1,0 +1,47 @@
+{
+  "version": "lamost_expansion_v1",
+  "seed": 20261018,
+  "source_train": "data/train/multisurvey_v1",
+  "train_output": "data/train/multisurvey_v2",
+  "test_output": "data/test/multisurvey_v1",
+  "generation_root": "data/generation/lamost_expansion_v1",
+  "raw_root": "data/raw/lamost_expansion_v1",
+  "run": "lamost_expansion_v1",
+  "prior_generation_root": "data/generation/multisurvey_v1",
+  "lamost_catalog": "data/raw/multisurvey_v1/catalogs/dr11_v2.0_LRS_catalogue.csv.gz",
+  "train_counts": {
+    "spectrum": {
+      "STAR": 4000,
+      "GALAXY": 4000,
+      "QSO": 4000
+    },
+    "joint": {
+      "STAR": 1334,
+      "GALAXY": 1333,
+      "QSO": 1333
+    },
+    "catalog_only": {
+      "STAR": 1333,
+      "GALAXY": 1334,
+      "QSO": 1333
+    }
+  },
+  "reserve_test_per_class": 2667,
+  "future_sdss_test_increment": 8000,
+  "explanation_fraction": 0.3,
+  "exclusion_arcsec": 5.0,
+  "duplicate_arcsec": 1.0,
+  "render_policy": "native_flux_sigma12_margin02_no_markers_v1",
+  "render_workers": 10,
+  "download_workers": 24,
+  "network_attempts": 2,
+  "teacher_config": "configs/generate_lamost_expansion_v1.json",
+  "teacher_prompt": "prompts/multisurvey_teacher.txt",
+  "review_prompt": "prompts/multisurvey_review.txt",
+  "pilot_per_class_modality": 4,
+  "review_per_class_modality": 10,
+  "catalog_failure_policy": "Use spectrum instead when fewer than two reliable photometric bands; retain one QA per object.",
+  "failed_teacher_policy": "Same Horizon endpoint, at most two total attempts per job including validation failures; then discard. No JD, no direct-answer fallback.",
+  "runtime_python": "python",
+  "auto_train": false
+}

@@ -1,0 +1,36 @@
+% Generated from verified results by support/build_main_results_table.py.
+\begin{table}[htbp]
+\caption{SDSS task-transfer performance of SpectraVLM on 12,914 spectral test objects.}
+\label{tab:sdss_results}
+\centering
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Classification} & \multicolumn{3}{c}{Galaxy redshift} & \multicolumn{3}{c}{Quasar redshift} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Model & Input & Acc.$\uparrow$ & F1$_{\rm macro}\uparrow$ & $\sigma_{\rm NMAD}\downarrow$ & MAE$\downarrow$ & $\eta_{0.15}\downarrow$ & $\sigma_{\rm NMAD}\downarrow$ & MAE$\downarrow$ & $\eta_{0.15}\downarrow$ \\
+ & & (\%) & (\%) & ($10^{-3}$) & & (\%) & ($10^{-3}$) & & (\%) \\
+\midrule
+\textbf{SpectraVLM} & Image & 95.28 & 95.28 & 1.476 & 0.04871 & 7.22 & 1.641 & 0.03073 & 2.00 \\
+\bottomrule
+\end{tabular*}
+\endgroup
+\par\medskip
+\begin{minipage}{\linewidth}
+\fontsize{9}{11}\selectfont
+\textit{Notes.} Image denotes a rendered spectrum. SpectraVLM uses spectral input only.
+SDSS objects are excluded from classification and redshift fine-tuning.
+Classification uses all test
+objects; redshift metrics use correctly classified galaxies
+and quasars with numerical redshift predictions.
+MAE is the mean absolute redshift
+error; $\sigma_{\rm NMAD}=1.4826\,\mathrm{median}|d-\mathrm{median}(d)|$,
+where $d=(z_{\rm pred}-z_{\rm ref})/(1+z_{\rm ref})$.
+$\eta_{0.15}$ is the percentage of valid numerical predictions with
+$|d|>0.15$ in this subset; no outliers are removed.
+\end{minipage}
+\end{table}
+

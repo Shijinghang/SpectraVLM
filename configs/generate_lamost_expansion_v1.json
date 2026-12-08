@@ -1,0 +1,15 @@
+{
+  "provider": "primary",
+  "endpoint": "https://example.invalid/v1/chat/completions",
+  "credential_variable": "SPECTRAVLM_TEACHER_API_KEY",
+  "user_agent": "OpenAI/Python",
+  "trust_env": false,
+  "model": "gpt-5.6-terra",
+  "max_completion_tokens": 9000,
+  "reasoning_effort": "high",
+  "workers": 45,
+  "max_attempts": 2,
+  "timeout_seconds": 360,
+  "retry_delay_seconds": 3,
+  "fallback": null
+}

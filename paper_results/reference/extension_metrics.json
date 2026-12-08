@@ -1,0 +1,238 @@
+{
+  "bal_multiturn": {
+    "n": 500,
+    "accuracy": 0.93,
+    "positive_recall": 0.96,
+    "negative_recall": 0.9,
+    "precision": 0.9056603773584906,
+    "f1": 0.9320388349514563,
+    "invalid": 0,
+    "truncated": 0,
+    "requested_schema_valid": 500,
+    "confusion_rows": [
+      "True",
+      "False"
+    ],
+    "confusion_columns": [
+      "True",
+      "False",
+      "INVALID"
+    ],
+    "confusion": [
+      [
+        240,
+        10,
+        0
+      ],
+      [
+        25,
+        225,
+        0
+      ]
+    ]
+  },
+  "bal_no_z": {
+    "n": 500,
+    "accuracy": 0.92,
+    "positive_recall": 0.98,
+    "negative_recall": 0.86,
+    "precision": 0.875,
+    "f1": 0.9245283018867925,
+    "invalid": 0,
+    "truncated": 0,
+    "requested_schema_valid": 500,
+    "confusion_rows": [
+      "True",
+      "False"
+    ],
+    "confusion_columns": [
+      "True",
+      "False",
+      "INVALID"
+    ],
+    "confusion": [
+      [
+        245,
+        5,
+        0
+      ],
+      [
+        35,
+        215,
+        0
+      ]
+    ]
+  },
+  "bal_with_z": {
+    "n": 500,
+    "accuracy": 0.922,
+    "positive_recall": 0.98,
+    "negative_recall": 0.864,
+    "precision": 0.8781362007168458,
+    "f1": 0.9262759924385633,
+    "invalid": 0,
+    "truncated": 0,
+    "requested_schema_valid": 500,
+    "confusion_rows": [
+      "True",
+      "False"
+    ],
+    "confusion_columns": [
+      "True",
+      "False",
+      "INVALID"
+    ],
+    "confusion": [
+      [
+        245,
+        5,
+        0
+      ],
+      [
+        34,
+        216,
+        0
+      ]
+    ]
+  },
+  "cl_forward": {
+    "n": 78,
+    "accuracy": 0.7564102564102564,
+    "positive_recall": 0.5641025641025641,
+    "negative_recall": 0.9487179487179487,
+    "precision": 0.9166666666666666,
+    "f1": 0.6984126984126984,
+    "invalid": 0,
+    "truncated": 0,
+    "requested_schema_valid": 78,
+    "confusion_rows": [
+      "True",
+      "False"
+    ],
+    "confusion_columns": [
+      "True",
+      "False",
+      "INVALID"
+    ],
+    "confusion": [
+      [
+        22,
+        17,
+        0
+      ],
+      [
+        2,
+        37,
+        0
+      ]
+    ],
+    "transition_accuracy": 0.6538461538461539,
+    "joint_decision_direction_accuracy": 0.6538461538461539
+  },
+  "cl_reverse": {
+    "n": 78,
+    "accuracy": 0.782051282051282,
+    "positive_recall": 0.6153846153846154,
+    "negative_recall": 0.9487179487179487,
+    "precision": 0.9230769230769231,
+    "f1": 0.7384615384615385,
+    "invalid": 0,
+    "truncated": 0,
+    "requested_schema_valid": 78,
+    "confusion_rows": [
+      "True",
+      "False"
+    ],
+    "confusion_columns": [
+      "True",
+      "False",
+      "INVALID"
+    ],
+    "confusion": [
+      [
+        24,
+        15,
+        0
+      ],
+      [
+        2,
+        37,
+        0
+      ]
+    ],
+    "transition_accuracy": 0.7435897435897436,
+    "joint_decision_direction_accuracy": 0.7435897435897436
+  },
+  "cl_same_a": {
+    "n": 78,
+    "accuracy": 1.0,
+    "positive_recall": null,
+    "negative_recall": 1.0,
+    "precision": 0,
+    "f1": 0,
+    "invalid": 0,
+    "truncated": 0,
+    "requested_schema_valid": 78,
+    "confusion_rows": [
+      "True",
+      "False"
+    ],
+    "confusion_columns": [
+      "True",
+      "False",
+      "INVALID"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        78,
+        0
+      ]
+    ],
+    "transition_accuracy": 1.0,
+    "joint_decision_direction_accuracy": 1.0
+  },
+  "cl_same_b": {
+    "n": 78,
+    "accuracy": 1.0,
+    "positive_recall": null,
+    "negative_recall": 1.0,
+    "precision": 0,
+    "f1": 0,
+    "invalid": 0,
+    "truncated": 0,
+    "requested_schema_valid": 78,
+    "confusion_rows": [
+      "True",
+      "False"
+    ],
+    "confusion_columns": [
+      "True",
+      "False",
+      "INVALID"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        78,
+        0
+      ]
+    ],
+    "transition_accuracy": 1.0,
+    "joint_decision_direction_accuracy": 1.0
+  },
+  "cl_order_pair": {
+    "n": 78,
+    "both_directions_correct": 43
+  }
+}

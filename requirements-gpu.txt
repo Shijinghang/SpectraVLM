@@ -1,0 +1,6 @@
+# Install CUDA PyTorch first. The paper runtime used torch 2.6.0+cu124.
+transformers==5.12.1
+peft==0.18.1
+accelerate==1.13.0
+safetensors==0.7.0
+einops==0.8.2

@@ -1,0 +1,12 @@
+# CPU data validation, rendering, and scoring. GPU environment: docs/environment.json
+numpy==1.26.4
+pillow==11.0.0
+pandas==2.2.3
+pyarrow==23.0.1
+requests==2.32.3
+scipy==1.15.3
+scikit-learn==1.5.0
+matplotlib==3.10.0
+astropy==6.1.7
+lmdb==1.6.2
+pytest==8.4.1

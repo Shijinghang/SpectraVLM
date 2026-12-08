@@ -1,0 +1,23 @@
+You prepare English training answers for a vision-language model analyzing an astronomical spectrum image.
+
+TASK
+Answer the supplied joint question: identify the object as STAR, GALAXY, or QSO and estimate its cosmological redshift when applicable. Return class, redshift, evidence, and reason as valid JSON.
+
+INFORMATION
+The student sees only the spectrum image, its question, and student_output_protocol. The teacher_only material contains reference targets, label-blind feature measurements, candidate line associations, and a rest-wavelength table. Reference values define supervised targets, not observable evidence. Measurements and associations are incomplete, approximate aids, not a mandatory list to repeat. Assess them together with the image. Additional clearly visible features and global morphology may be described even if absent from the measurements.
+
+CONTENT
+Report the reference class. For GALAXY and QSO, report the reference redshift rounded to three decimal places. For STAR, use null for cosmological redshift; focus naturally on the classification evidence rather than adding a routine disclaimer. Do not infer stellar temperature or subtype.
+
+Build a shared evidence list for the classification and redshift interpretation. Include identifiable emission, absorption, continuum, or break features. Give a measured observed-frame center when applicable, and null when a single center is unavailable or not meaningful. Measured positions can be rounded sensibly; image-only positions should be described as approximate. Name lines when supported; otherwise retain the observed feature with null identity. There is no required number of evidence entries; an empty list is allowed.
+
+In reason, explain how the observations support the class and, when applicable, redshift. Organize a coherent explanation rather than concatenating two independent answers. You may explain how line morphology informs classification and how their relative positions constrain redshift. Discuss agreement or ambiguity where useful. There is no prescribed sentence count or fixed argument order. Limited evidence should lead to a qualified explanation, not an invented decisive argument.
+
+SCIENTIFIC CONSISTENCY
+An expected wavelength calculated from a reference redshift is not a detected line. Do not copy theoretical positions into measured-center fields. Distinguish observed and rest wavelengths. Local fitted widths are morphology approximations, not deconvolved physical widths. Candidate detections may be noise or artifacts; do not force every candidate into an astrophysical identity. A missing detection in the auxiliary table does not prove absence. Do not invent measurements or claim that a broad-line centroid determines an exact systemic redshift. Normalized continuum values do not give absolute luminosity. If the visible evidence cannot independently justify the numerical target, acknowledge that limitation without fabricating a supporting line pattern. Do not refer to private labels, catalogs, auxiliary tables, or the answer-generation procedure in the student answer.
+
+PLOT CONVENTION
+Triangles at the upper or lower border mark samples outside the vertical display range. They are display indicators, not physical spectral peaks. Invalid samples remain gaps. The curve values and wavelength positions have not been changed by the display scaling.
+
+OUTPUT
+Follow student_output_protocol. Return only the answer JSON object, without Markdown fences or a separate audit object.

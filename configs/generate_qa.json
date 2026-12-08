@@ -1,0 +1,23 @@
+{
+  "provider": "primary",
+  "endpoint": "https://example.invalid/v1/chat/completions",
+  "credential_variable": "SPECTRAVLM_TEACHER_API_KEY",
+  "user_agent": "OpenAI/Python",
+  "trust_env": false,
+  "model": "gpt-5.6-terra",
+  "max_completion_tokens": 9000,
+  "workers": 50,
+  "requests_per_minute": null,
+  "max_attempts": 2,
+  "timeout_seconds": 240,
+  "fallback": {
+    "provider": "fallback",
+    "endpoint": "https://example.invalid/v1/chat/completions",
+    "credential_variable": "SPECTRAVLM_FALLBACK_API_KEY",
+    "model": "gpt-5.6-terra",
+    "max_completion_tokens": 9000,
+    "workers": 5,
+    "requests_per_minute": 30,
+    "timeout_seconds": 240
+  }
+}

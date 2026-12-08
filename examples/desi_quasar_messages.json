@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "Analyze the spectrum and return a valid JSON object with exactly four fields: \"class\": \"STAR\", \"GALAXY\", or \"QSO\"; \"redshift\": a number rounded to three decimal places for GALAXY/QSO, or null for STAR; \"evidence\": a list of objects; \"reason\": an English explanation. Each evidence object contains \"feature\" (a description), \"observed_wavelength_angstrom\" (an observed-frame center or null), and \"line_identification\" (a supported identity or null). Use as much evidence and explanation as the spectrum warrants; an empty list is allowed."
+  },
+  {
+    "role": "user",
+    "content": "What type of astronomical object is shown in this spectrum, and what is its redshift? Explain using the spectral evidence."
+  }
+]

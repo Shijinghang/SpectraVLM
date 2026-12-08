@@ -1,0 +1,24 @@
+{
+  "repo": "polymathic-ai/astroclip",
+  "revision": "4af71e5249be4f04ac0a3e6b24d6d15e331f1e14",
+  "files": {
+    "astroclip.ckpt": {
+      "type": "file",
+      "oid": "4fc3e79987954808894b17321cc5a9cf9b3178ff",
+      "size": 1680929841,
+      "lfs": {
+        "oid": "e16893952be34d570022012a94fe541d5c6fa985dda3f8d13354c2ad52896d56",
+        "size": 1680929841,
+        "pointerSize": 135
+      },
+      "xetHash": "a1347b1c7ab63f59c8a36860a9911f4a117804b2afed12e646e49118ba65b5d3",
+      "path": "astroclip.ckpt"
+    },
+    "README.md": {
+      "type": "file",
+      "oid": "d0d477894878f452e8d284e6d27e70ba986cfa8e",
+      "size": 212,
+      "path": "README.md"
+    }
+  }
+}

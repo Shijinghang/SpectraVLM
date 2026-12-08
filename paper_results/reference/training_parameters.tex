@@ -1,0 +1,34 @@
+\begin{table}[htbp]
+\caption{Fine-tuning settings for the evaluated mixed-task model.}
+\label{tab:training}
+\centering\small
+\renewcommand{\arraystretch}{1.06}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}l@{}}
+\toprule
+Setting & Value \\
+\midrule
+Training epochs & 3 \\
+Effective batch size & 96 \\
+LoRA rank $r$ / $\alpha$ / dropout & $16\,/\,32\,/\,0.05$ \\
+Language LoRA learning rate & $5\times10^{-5}$ \\
+Visual merger learning rate & $2\times10^{-4}$ \\
+Visual encoder learning rate & $5\times10^{-6}$ \\
+Optimizer & AdamW \\
+Learning-rate schedule & Warmup followed by cosine decay \\
+Warmup & 82 optimizer steps ($\simeq3\%$) \\
+Weight decay & 0.01 \\
+Maximum gradient norm & 1.0 \\
+Maximum training sequence length & 4096 tokens \\
+Arithmetic & BF16 mixed precision \\
+Random seed & 20261018 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+The effective batch comprises four devices, two examples per device,
+and 12 gradient-accumulation steps. The encoder and merger parameters
+are fully trainable; language-model updates are restricted to LoRA
+adapters. Trainable visual parameters are stored in FP32 under BF16
+autocasting. The training length includes both input and target tokens.
+\end{minipage}
+\end{table}

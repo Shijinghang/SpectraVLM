@@ -1,0 +1,48 @@
+{
+  "repo": "polymathic-ai/aion-base",
+  "revision": "40541618104bab0fa85c8af68daeb867a720bb8c",
+  "files": {
+    "config.json": {
+      "type": "file",
+      "oid": "6f1f456a869ecb0ad46c476d23624cd2f662224f",
+      "size": 1747,
+      "path": "config.json"
+    },
+    "model.safetensors": {
+      "type": "file",
+      "oid": "c72102966686c2ceffcafe76d63b91072a809be7",
+      "size": 1272679168,
+      "lfs": {
+        "oid": "b89465b7a8f3b593df864f4cb26b2fd0440c8dd7853b60323fe4c768ee8b234b",
+        "size": 1272679168,
+        "pointerSize": 135
+      },
+      "xetHash": "e5d2d3c11a0fdaeac1688034f893f39697f9d257e2ad19cb0d1553fd98f4533f",
+      "path": "model.safetensors"
+    },
+    "README.md": {
+      "type": "file",
+      "oid": "59d0f163d87d72c88c6834f51b332fab1d7a7c6e",
+      "size": 5438,
+      "path": "README.md"
+    },
+    "codecs/spectrum/config.json": {
+      "type": "file",
+      "oid": "cf22258761024906a307a93d1627b1f4883ee85d",
+      "size": 494,
+      "path": "codecs/spectrum/config.json"
+    },
+    "codecs/spectrum/model.safetensors": {
+      "type": "file",
+      "oid": "a924063f2700b75df5ffb5b414fbd875dd5536f0",
+      "size": 99104616,
+      "lfs": {
+        "oid": "3773436104a195fc5759e343fe0b95e848ff049061d2f94e7b41a1e69f173c9b",
+        "size": 99104616,
+        "pointerSize": 133
+      },
+      "xetHash": "98597600303c1a7ec10bc2481bfa79707fddef2d72732968ae40b40fc37fbe9c",
+      "path": "codecs/spectrum/model.safetensors"
+    }
+  }
+}

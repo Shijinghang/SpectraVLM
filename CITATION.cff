@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the SpectraVLM paper and the software release."
+title: SpectraVLM
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Shi
+    given-names: Jing-Hang
+  - family-names: Zhang
+    given-names: Yanxia
+    orcid: https://orcid.org/0000-0002-6610-5265
+  - family-names: Luo
+    given-names: Ali
+  - family-names: Li
+    given-names: Changhua
+  - family-names: Kong
+    given-names: Xiao

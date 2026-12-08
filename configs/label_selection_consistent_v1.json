@@ -1,0 +1,101 @@
+{
+  "version": "desi_dr1_consistent_v1",
+  "status": "user_agreed_2026_10_17",
+  "survey": "main",
+  "common": {
+    "primary": true,
+    "objtype": "TGT",
+    "fiberstatus": 0,
+    "exclude_known_calibration": true,
+    "duplicate_radius_arcsec": 1.0,
+    "minimum_photometric_bands": 1
+  },
+  "star": {
+    "rr_class": "STAR",
+    "zwarn": 0,
+    "exclude_selected_qso_match": true,
+    "cosmological_redshift": false
+  },
+  "galaxy": {
+    "rr_class": "GALAXY",
+    "exclude_selected_qso_match": true,
+    "bgs": {
+      "zwarn": 0,
+      "deltachi2_gt": 40.0,
+      "z_gt": 0.0,
+      "z_lt": 0.6
+    },
+    "lrg": {
+      "zwarn": 0,
+      "deltachi2_gt": 15.0,
+      "z_gt": 0.0,
+      "z_lt": 1.5
+    },
+    "elg": {
+      "z_gt": 0.0,
+      "z_lt": 1.6,
+      "log10_oii_snr_gt_intercept": 0.9,
+      "log10_deltachi2_slope": -0.2,
+      "measurement": "DESI Iron EMLINEFIT OII_FLUX * sqrt(OII_FLUX_IVAR)",
+      "require_zwarn_zero": false
+    },
+    "multiple_target_bits": "Accept if at least one applicable published tracer criterion passes; record all passing routes.",
+    "unrecognized_tracer_or_missing_required_measurements": "not_selected_no_inferred_label_error"
+  },
+  "qso": {
+    "catalog": "QSO_cat_iron_cumulative_v0.fits",
+    "qso_maskbits_gt": 0,
+    "redshift_gt": 0.0,
+    "extra_qn_threshold": null,
+    "require_mgii": false,
+    "require_zwarn_zero": false,
+    "choose_record": "main survey, selected, finite positive Z, good fiber; prefer largest COADD_EXPTIME then latest LASTNIGHT then smallest TILEID",
+    "repeat_conflict": {
+      "reliable_records": "selected main records with ZWARN=0 and good fiber",
+      "normalized_z_span_gt": 0.01
+    },
+    "zlya": {
+      "main_dark_only": true,
+      "zwarn": 0,
+      "z_gt": 1.6,
+      "maximum_normalized_change": 0.01
+    },
+    "known_template_boundary": {
+      "refit_mask": 16,
+      "center": 1.4,
+      "half_width": 0.001
+    },
+    "catalog_redshift_agreement": {
+      "columns": [
+        "Z",
+        "Z_RR"
+      ],
+      "same_catalog_record": true,
+      "maximum_abs_difference_over_1_plus_Z": 0.01,
+      "require_finite_values": true,
+      "missing_record": "exclude_unverifiable_auto_reference",
+      "label_action": "Retain original published/catalog reference verbatim. Never substitute Z_RR.",
+      "origin": "Project consistency selection, not an official DESI requirement",
+      "reference_exception": {
+        "source": "DESI_HIGHZ_YANG2023_VI",
+        "treatment": "Separate published-VI reference cohort; report separately"
+      }
+    }
+  },
+  "vi_veto": {
+    "minimum_quality": 3,
+    "require_no_vi_conflict": true,
+    "normalized_z_difference_gt": 0.01
+  },
+  "original_split": "data/experiments/qa12k_v1/split_manifest.json",
+  "no_model_outputs_used": true,
+  "sources": [
+    "https://data.desi.lbl.gov/doc/releases/dr1/",
+    "https://arxiv.org/html/2208.08516v3",
+    "https://desidatamodel.readthedocs.io/en/25.3/DESI_ROOT/survey/catalogs/RELEASE/QSO/SPECPROD/QSO_cat_cumulative.html",
+    "https://data.desi.lbl.gov/doc/releases/dr1/known-issues/",
+    "https://data.desi.lbl.gov/doc/releases/dr1/vac/zlya/"
+  ],
+  "parent_policy": "configs/label_selection_final.json",
+  "parent_sha256": "7a0734bf774d7b7631d3f469344f7d07a44125518461d970db35ab16741bd1e9"
+}

@@ -1,0 +1,8 @@
+{
+  "model": "models/Qwen3.5-9B",
+  "model_type": "qwen3_5",
+  "seed": 20261018,
+  "max_sequence_length": 4096,
+  "checkpoint": "models/SpectraVLM-9B",
+  "attention_implementation": "sdpa"
+}

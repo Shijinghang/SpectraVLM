@@ -1,0 +1,55 @@
+{
+  "version": "multisurvey_v1",
+  "seed": 20261015,
+  "train_counts": {
+    "STAR": 6666,
+    "GALAXY": 6667,
+    "QSO": 6667
+  },
+  "catalog_only_counts": {
+    "STAR": 3333,
+    "GALAXY": 3333,
+    "QSO": 3334
+  },
+  "explanation_fraction": 0.3,
+  "catalog_root": "data/catalogs/multisurvey_v1",
+  "generation_root": "data/generation/catalog_v1",
+  "training_root": "data/train/catalog",
+  "test_root": "data/test/catalog",
+  "xmatch_endpoint": "https://cdsxmatch.cds.unistra.fr/xmatch/api/v1/sync",
+  "batch_size": 2000,
+  "fetch_workers": 3,
+  "fetch_timeout_seconds": 180,
+  "fetch_attempts": 2,
+  "query_radius_arcsec": 5,
+  "accept_radius_arcsec": 1.0,
+  "ambiguity_margin_arcsec": 0.5,
+  "max_magnitude_error": 0.3,
+  "surveys": {
+    "ps1": "II/349/ps1",
+    "sdss": "V/154/sdss16",
+    "gaia": "I/355/gaiadr3"
+  },
+  "teacher_config": "configs/generate_qa.json",
+  "source_policy": "One measurement per band: SDSS u; prefer PS1 grizy, then SDSS gri z or Legacy grz if unavailable; existing WISE W1/W2. Gaia DR3 astrometry only. No Gaia photometry, Gaia DR2 fallback or GALEX. Never use external catalog labels or photo-z products in prompts.",
+  "extinction_policy": "Legacy/WISE corrected with recorded MW_TRANSMISSION; PS1 and SDSS corrected using documented fixed SFD E(B-V) coefficients. All correction states explicit. Full-column corrections are not intrinsic stellar photometry. SDSS retains native near-AB magnitude scale, no undocumented zero-point transformation.",
+  "extinction_coefficients": {
+    "ps1": {
+      "g": 3.172,
+      "r": 2.271,
+      "i": 1.682,
+      "z": 1.322,
+      "y": 1.087
+    },
+    "sdss": {
+      "u": 4.239,
+      "g": 3.303,
+      "r": 2.285,
+      "i": 1.698,
+      "z": 1.263
+    }
+  },
+  "extinction_reference": "Schlafly & Finkbeiner 2011 Table 6, R_V=3.1, coefficients per SFD E(B-V); no additional 0.86 scaling",
+  "failed_teacher_policy": "One retry, then discard; never replace failed explanation with a direct answer.",
+  "split_policy": "Use only current core train objects for new training; current 900 validation objects and 14590 DESI test objects remain in their original partitions."
+}

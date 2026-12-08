@@ -1,0 +1,38 @@
+{
+  "qwen35-fast-cu124": {
+    "python": "3.10.20",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.12.1",
+    "peft": "0.18.1",
+    "accelerate": "1.13.0",
+    "numpy": "2.2.6",
+    "pillow": "12.1.1",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "safetensors": "0.7.0",
+    "requests": "2.33.1",
+    "flash-linear-attention": "0.4.0",
+    "causal-conv1d": "1.5.3.post1",
+    "triton": "3.2.0"
+  },
+  "fastsci": {
+    "python": "3.10.18",
+    "torch": "2.4.0",
+    "transformers": "4.57.1",
+    "peft": "0.18.1",
+    "accelerate": "1.13.0",
+    "numpy": "1.26.4",
+    "pillow": "11.0.0",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1",
+    "safetensors": "0.4.5",
+    "requests": "2.32.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.5.0",
+    "matplotlib": "3.10.0",
+    "astropy": "6.1.7",
+    "lmdb": "1.6.2",
+    "pytest": "8.4.1",
+    "triton": "3.0.0"
+  }
+}

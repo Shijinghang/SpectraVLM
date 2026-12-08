@@ -1,0 +1,37 @@
+{
+  "version": "multisurvey_v1",
+  "seed": 20261018,
+  "source_train": "data/train/full_v4_display",
+  "train_output": "data/train/multisurvey_v1",
+  "test_output": "data/test/multisurvey_v1",
+  "generation_root": "data/generation/multisurvey_v1",
+  "raw_root": "data/raw/multisurvey_v1",
+  "run": "multisurvey_v1_epoch3",
+  "lamost_catalog": "data/raw/multisurvey_v1/catalogs/dr11_v2.0_LRS_catalogue.csv.gz",
+  "sdss_catalog": "data/raw/catalogs/sdss_catalog.csv",
+  "dr16q_catalog": "data/raw/catalogs/DR16Q_v4.fits",
+  "lamost_per_class": {
+    "train": 3000,
+    "val": 300,
+    "test": 1667
+  },
+  "sdss_per_class": 1667,
+  "catalog_per_class_modality": {
+    "train": 1000,
+    "val": 100
+  },
+  "explanation_fraction": 0.3,
+  "exclusion_arcsec": 5.0,
+  "duplicate_arcsec": 1.0,
+  "render_policy": "native_flux_sigma12_margin02_no_markers_v1",
+  "render_workers": 12,
+  "download_workers": 16,
+  "network_attempts": 2,
+  "teacher_config": "configs/generate_qa.json",
+  "pilot_per_class_modality": 4,
+  "review_per_origin": 90,
+  "review_major_error_fraction": 0.05,
+  "gpu_ids": "4,5,6,7",
+  "runtime_python": "python",
+  "analysis_python": "python"
+}

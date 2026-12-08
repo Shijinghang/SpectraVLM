@@ -1,0 +1,54 @@
+% Generated from verified results by support/build_main_results_table.py.
+\begin{table}[htbp]
+\caption{Classification and redshift performance on the DESI and LAMOST test samples.}
+\label{tab:main_results}
+\centering
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Classification} & \multicolumn{3}{c}{Galaxy redshift} & \multicolumn{3}{c}{Quasar redshift} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Model & Input & Acc.$\uparrow$ & F1$_{\rm macro}\uparrow$ & $\sigma_{\rm NMAD}\downarrow$ & MAE$\downarrow$ & $\eta_{0.15}\downarrow$ & $\sigma_{\rm NMAD}\downarrow$ & MAE$\downarrow$ & $\eta_{0.15}\downarrow$ \\
+ & & (\%) & (\%) & ($10^{-3}$) & & (\%) & ($10^{-3}$) & & (\%) \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{(a) DESI: $N=14,744$}} \\
+Qwen3.5-9B (base) & Image + C & 57.88 & 47.20 & 92.043 & 0.23846 & 59.03 & 277.189 & 1.90097 & 82.61 \\
+AstroCLIP + heads & 1D spectrum & 99.63 & 99.63 & 14.819 & 0.02472 & 0.19 & 34.783 & 0.11311 & 2.56 \\
+AION + heads & 1D spectrum & 99.62 & 99.62 & 11.868 & 0.01544 & 0.21 & 13.914 & 0.05069 & 0.68 \\
+\addlinespace[2pt]
+\textbf{SpectraVLM} & Image + C & 99.65 & 99.65 & 0.679 & 0.00327 & 0.37 & 0.938 & 0.00794 & 0.21 \\
+ & Image & 99.50 & 99.50 & 0.667 & 0.00289 & 0.29 & 0.926 & 0.00923 & 0.29 \\
+ & C & 98.24 & 98.25 & 36.588 & 0.04501 & 0.91 & 78.847 & 0.26142 & 17.43 \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{(b) LAMOST: $N=12,565$}} \\
+Qwen3.5-9B (base) & Image + C & 41.86 & 32.09 & 43.831 & 0.07455 & 4.58 & 218.682 & 0.74254 & 77.78 \\
+AstroCLIP + heads & 1D spectrum & 98.37 & 98.38 & 12.967 & 0.01881 & 0.31 & 70.659 & 0.24069 & 18.74 \\
+AION + heads & 1D spectrum & 98.16 & 98.18 & 9.455 & 0.01259 & 0.38 & 25.426 & 0.13767 & 10.17 \\
+\addlinespace[2pt]
+\textbf{SpectraVLM} & Image + C & 98.76 & 98.77 & 0.612 & 0.00169 & 0.12 & 1.904 & 0.06839 & 5.69 \\
+ & Image & 98.15 & 98.16 & 0.594 & 0.00190 & 0.19 & 1.898 & 0.07582 & 6.09 \\
+ & C & 97.82 & 97.83 & 20.757 & 0.02146 & 0.14 & 57.402 & 0.20624 & 13.01 \\
+\bottomrule
+\end{tabular*}
+\endgroup
+\par\medskip
+\begin{minipage}{\linewidth}
+\fontsize{9}{11}\selectfont
+\textit{Notes.} Image denotes a rendered spectrum; C denotes catalog text.
+Spectrum specialists are compared with
+the Image-only SpectraVLM rows. LAMOST uses the common 12,565-object
+catalog-matched subset of its 13,002-object spectrum-only test.
+Classification uses all test
+objects; redshift metrics use each model's correctly classified galaxies
+and quasars with numerical redshift predictions.
+MAE is the mean absolute redshift
+error; $\sigma_{\rm NMAD}=1.4826\,\mathrm{median}|d-\mathrm{median}(d)|$,
+where $d=(z_{\rm pred}-z_{\rm ref})/(1+z_{\rm ref})$.
+$\eta_{0.15}$ is the percentage of valid numerical predictions with
+$|d|>0.15$ in this subset; no outliers are removed.
+\end{minipage}
+\end{table}
+

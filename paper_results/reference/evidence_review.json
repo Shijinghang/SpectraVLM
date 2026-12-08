@@ -1,0 +1,45 @@
+{
+  "review_type": "human_aggregate",
+  "assessment_method": "Manual judgment of complete responses against the input spectra and catalog measurements.",
+  "responses": 500,
+  "raw_case_level_records_supplied_for_this_revision": false,
+  "sampling": {
+    "inputs": "joint spectrum image and catalog",
+    "surveys": [
+      "DESI",
+      "LAMOST"
+    ],
+    "method": "Stratified random sampling by survey and reference class",
+    "classes": [
+      "STAR",
+      "GALAXY",
+      "QSO"
+    ],
+    "stratum_counts_provided": false
+  },
+  "evidence_rubric": {
+    "unit": "Entire response: evidence list and explanation",
+    "incorrect_if": "At least one clear, substantive factual error, for example a misidentified spectral line.",
+    "minor_plot_reading_or_rounding_errors_alone_incorrect": false
+  },
+  "counts": {
+    "evidence_correct": 476,
+    "evidence_incorrect": 24
+  },
+  "metrics": {
+    "evidence_correct": {
+      "numerator": 476,
+      "denominator": 500,
+      "fraction": 0.952,
+      "percent": 95.2,
+      "display_percent": "95.20%"
+    },
+    "evidence_incorrect": {
+      "numerator": 24,
+      "denominator": 500,
+      "fraction": 0.048,
+      "percent": 4.8,
+      "display_percent": "4.80%"
+    }
+  }
+}

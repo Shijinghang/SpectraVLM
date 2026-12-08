@@ -1,0 +1,17 @@
+{
+  "class": "QSO",
+  "redshift": 4.084,
+  "evidence": [
+    {
+      "feature": "Strong broad emission feature near 6180 Å, with a sharp change in the continuum toward shorter wavelengths",
+      "observed_wavelength_angstrom": 6180,
+      "line_identification": "Ly-alpha"
+    },
+    {
+      "feature": "Broad emission bump near 7870 Å",
+      "observed_wavelength_angstrom": 7870,
+      "line_identification": "C IV"
+    }
+  ],
+  "reason": "The spectrum has a quasar-like continuum and broad ultraviolet emission features. Ly-alpha at 1215.67 Å would appear at 1215.67 × (1 + 4.084) = 6180.47 Å, consistent with the strong feature near 6180 Å. C IV at 1549.06 Å would appear at 1549.06 × (1 + 4.084) = 7875.42 Å, consistent with the broad feature near 7870 Å given the visual width and limited precision. The combined line pattern supports a QSO at redshift 4.084."
+}

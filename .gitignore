@@ -1,0 +1,16 @@
+/data/
+/models/
+/results/
+/vendor/
+/.venv*/
+/.dist/
+/build/
+/.runtime/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/

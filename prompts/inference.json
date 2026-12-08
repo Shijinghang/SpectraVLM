@@ -1,0 +1,32 @@
+{
+  "direct": [
+    {
+      "role": "system",
+      "content": "Analyze the spectrum and return only a valid JSON object with exactly two fields: \"class\": \"STAR\", \"GALAXY\", or \"QSO\"; \"redshift\": a number rounded to three decimal places for GALAXY/QSO, or null for STAR. Do not output evidence, reason, explanations, or Markdown. Triangles at plot borders mark samples beyond the vertical display range, not spectral features."
+    },
+    {
+      "role": "user",
+      "content": "What type of astronomical object is shown in this spectrum, and what is its redshift?"
+    }
+  ],
+  "evidence": [
+    {
+      "role": "system",
+      "content": "Analyze the spectrum and return a valid JSON object with exactly three fields: \"class\": \"STAR\", \"GALAXY\", or \"QSO\"; \"redshift\": a number rounded to three decimal places for GALAXY/QSO, or null for STAR; \"evidence\": a list of objects. Each evidence object contains \"feature\" (a description), \"observed_wavelength_angstrom\" (an observed-frame center or null), and \"line_identification\" (a supported identity or null). Use as much evidence as the spectrum warrants; an empty list is allowed. Do not output reason, additional explanation, or Markdown. Triangles at plot borders mark samples beyond the vertical display range, not spectral features."
+    },
+    {
+      "role": "user",
+      "content": "What type of astronomical object is shown in this spectrum, and what is its redshift? Include the spectral evidence, without a separate reason."
+    }
+  ],
+  "evidence_reason": [
+    {
+      "role": "system",
+      "content": "Analyze the spectrum and return a valid JSON object with exactly four fields: \"class\": \"STAR\", \"GALAXY\", or \"QSO\"; \"redshift\": a number rounded to three decimal places for GALAXY/QSO, or null for STAR; \"evidence\": a list of objects; \"reason\": an English explanation. Each evidence object contains \"feature\" (a description), \"observed_wavelength_angstrom\" (an observed-frame center or null), and \"line_identification\" (a supported identity or null). Use as much evidence and explanation as the spectrum warrants; an empty list is allowed. Triangles at plot borders mark samples beyond the vertical display range, not spectral features."
+    },
+    {
+      "role": "user",
+      "content": "What type of astronomical object is shown in this spectrum, and what is its redshift? Explain using the spectral evidence."
+    }
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "complete": true,
+  "verified": true,
+  "conditions": [
+    {
+      "model": "Qwen3.5-9B (base)",
+      "model_key": "base",
+      "survey": "DESI",
+      "input": "Image + C",
+      "metrics": {
+        "classification": {
+          "n": 14744,
+          "accuracy": 0.5788117200217038,
+          "macro_f1": 0.4719611805135273,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 3964,
+              "GALAXY": 733,
+              "QSO": 0,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 202,
+              "GALAXY": 4547,
+              "QSO": 137,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 2664,
+              "GALAXY": 2474,
+              "QSO": 23,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4886,
+            "valid": 4684,
+            "missing": 202,
+            "coverage": 0.9586573884568154,
+            "mae": 0.24126472622669984,
+            "mse": 0.08379047601130102,
+            "rmse": 0.2894658460186642,
+            "r2": -2.8196057106763877,
+            "nmad": 0.09447160472195254,
+            "median_abs_normalized_error": 0.17182137683663398,
+            "success_abs_dz_le_0.003_all": 0.0030699959066721244,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.9969300040933279,
+            "success_abs_dz_le_0.01_all": 0.011461318051575931,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.9885386819484241,
+            "success_abs_dz_le_0.05_all": 0.06897257470323373,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.9310274252967663,
+            "success_abs_dz_le_0.15_all": 0.38907081457224724,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.6109291854277528,
+            "outlier_count_gt_0.01": 4628,
+            "outlier_fraction_gt_0.01_valid": 0.9880444064901793,
+            "outlier_count_gt_0.15": 2783,
+            "outlier_fraction_gt_0.15_valid": 0.5941502988898377
+          },
+          "QSO": {
+            "eligible": 5161,
+            "valid": 2497,
+            "missing": 2664,
+            "coverage": 0.4838209649292773,
+            "mae": 1.731679963186171,
+            "mse": 3.9867953286149764,
+            "rmse": 1.9966961032202613,
+            "r2": -3.0026169722553533,
+            "nmad": 0.1309664871228188,
+            "median_abs_normalized_error": 0.6077964670572185,
+            "success_abs_dz_le_0.003_all": 0.0,
+            "failure_abs_dz_gt_0.003_or_missing_all": 1.0,
+            "success_abs_dz_le_0.01_all": 0.00019376089905057158,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.9998062391009495,
+            "success_abs_dz_le_0.05_all": 0.0007750435962022863,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.9992249564037977,
+            "success_abs_dz_le_0.15_all": 0.0027126525867080024,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.997287347413292,
+            "outlier_count_gt_0.01": 2496,
+            "outlier_fraction_gt_0.01_valid": 0.9995995194233079,
+            "outlier_count_gt_0.15": 2483,
+            "outlier_fraction_gt_0.15_valid": 0.9943932719263116
+          }
+        },
+        "output": {
+          "total": 14744,
+          "json_valid": 14744,
+          "schema_valid": 14744,
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/base/DESI/predictions.jsonl": "20b818f1aac3835ec42429c1c700fe180b67be0ee5b244f956807fdab3d5a32b",
+        "results/table2_baselines_v2/base/DESI/metrics.json": "4f07b4cc8bd4a3c22e80b456bea41062480403995b189048298aeefbbc1c183d",
+        "results/table2_baselines_v2/base/DESI/verification.json": "2f3dede146a9cd997f5ee281e9146eae6cb241cfb22e3578dd8039e951f98f07",
+        "data/test/multisurvey_v2/final_joint/test_labels.json": "a77130b3ba88db7df239be2a63440e605bc3b1e4e49e37dd15aa4b71d155b55b",
+        "results/table2_baselines_v2/base/DESI/protocol.json": "283b1fce6deb26264804bb6500ed218e02e4a210fb3df2ee797ba097a5e13434",
+        "results/table2_baselines_v2/base/DESI/config.json": "a697bae6a0fd5711638507ff651a777979fd11bd3e2a367f0eac3e629a2dad7d"
+      }
+    },
+    {
+      "model": "Qwen3.5-9B (base)",
+      "model_key": "base",
+      "survey": "LAMOST",
+      "input": "Image + C",
+      "metrics": {
+        "classification": {
+          "n": 12565,
+          "accuracy": 0.41862315957023477,
+          "macro_f1": 0.3209253984497424,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 1103,
+              "GALAXY": 2865,
+              "QSO": 3,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 6,
+              "GALAXY": 4148,
+              "QSO": 127,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 152,
+              "GALAXY": 4152,
+              "QSO": 9,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4281,
+            "valid": 4275,
+            "missing": 6,
+            "coverage": 0.9985984583041345,
+            "mae": 0.09388735072514619,
+            "mse": 0.04245107610178492,
+            "rmse": 0.20603658923061438,
+            "r2": -12.158068583060262,
+            "nmad": 0.044824739427670575,
+            "median_abs_normalized_error": 0.06013152688971907,
+            "success_abs_dz_le_0.003_all": 0.019621583742116328,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.9803784162578837,
+            "success_abs_dz_le_0.01_all": 0.07918710581639804,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.920812894183602,
+            "success_abs_dz_le_0.05_all": 0.41345480028030834,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.5865451997196917,
+            "success_abs_dz_le_0.15_all": 0.9357626722728335,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.06423732772716655,
+            "outlier_count_gt_0.01": 3936,
+            "outlier_fraction_gt_0.01_valid": 0.9207017543859649,
+            "outlier_count_gt_0.15": 269,
+            "outlier_fraction_gt_0.15_valid": 0.06292397660818713
+          },
+          "QSO": {
+            "eligible": 4313,
+            "valid": 4161,
+            "missing": 152,
+            "coverage": 0.9647577092511013,
+            "mae": 1.4190058035856765,
+            "mse": 2.4948167352472344,
+            "rmse": 1.5794988873839813,
+            "r2": -4.19476001486167,
+            "nmad": 0.11213028157330444,
+            "median_abs_normalized_error": 0.5831044178004718,
+            "success_abs_dz_le_0.003_all": 0.0004637143519591931,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.9995362856480408,
+            "success_abs_dz_le_0.01_all": 0.0004637143519591931,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.9995362856480408,
+            "success_abs_dz_le_0.05_all": 0.0030141432877347552,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.9969858567122653,
+            "success_abs_dz_le_0.15_all": 0.017853002550428935,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.982146997449571,
+            "outlier_count_gt_0.01": 4159,
+            "outlier_fraction_gt_0.01_valid": 0.9995193463109829,
+            "outlier_count_gt_0.15": 4084,
+            "outlier_fraction_gt_0.15_valid": 0.981494832972843
+          }
+        },
+        "output": {
+          "total": 12565,
+          "json_valid": 12565,
+          "schema_valid": 12565,
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/base/LAMOST/predictions.jsonl": "0fe9c785fe37eba1b307f7d77b5609454e3b3183e4bc76eb3f41b9b7d264b441",
+        "results/table2_baselines_v2/base/LAMOST/metrics.json": "05871fe7f1db40112a935562dc1fe0ef15f86cb621d664266a282cc415c583ae",
+        "results/table2_baselines_v2/base/LAMOST/verification.json": "1aee25b2be6ead83e7d9910a3b27e6c05c88f5b7af8886d6d5374f67d21a3f4c",
+        "data/test/multisurvey_v2/lamost_paired_joint/test_labels.json": "5593b833d17c4dd62c551183f41785cccd93d32847b3ee7bf4e04bc67b0db645",
+        "results/table2_baselines_v2/base/LAMOST/protocol.json": "bc6a68b41d05923317a8f57977ce58ea340f3bfdbf6f45edba71c9dda935f685",
+        "results/table2_baselines_v2/base/LAMOST/config.json": "4eb778bcff99beee43da15588e2c017c1788442fcb76f3aa5d5cd3da5370eb99"
+      }
+    },
+    {
+      "model": "Qwen3.5-9B (base)",
+      "model_key": "base",
+      "survey": "SDSS",
+      "input": "Image",
+      "metrics": {
+        "classification": {
+          "n": 12914,
+          "accuracy": 0.313458262350937,
+          "macro_f1": 0.18372174518648524,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 2,
+              "GALAXY": 4286,
+              "QSO": 14,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 11,
+              "GALAXY": 3831,
+              "QSO": 460,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 9,
+              "GALAXY": 4086,
+              "QSO": 215,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4302,
+            "valid": 4291,
+            "missing": 11,
+            "coverage": 0.997443049744305,
+            "mae": 0.4303020005087392,
+            "mse": 0.2815823419846398,
+            "rmse": 0.5306433284086777,
+            "r2": -3.544808389624504,
+            "nmad": 0.13827513825566617,
+            "median_abs_normalized_error": 0.3011037544353813,
+            "success_abs_dz_le_0.003_all": 0.007670850767085077,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.9923291492329149,
+            "success_abs_dz_le_0.01_all": 0.019293351929335192,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.9807066480706648,
+            "success_abs_dz_le_0.05_all": 0.09042305904230591,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.9095769409576941,
+            "success_abs_dz_le_0.15_all": 0.2536029753602975,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.7463970246397025,
+            "outlier_count_gt_0.01": 4208,
+            "outlier_fraction_gt_0.01_valid": 0.9806571894663249,
+            "outlier_count_gt_0.15": 3200,
+            "outlier_fraction_gt_0.15_valid": 0.7457469121416919
+          },
+          "QSO": {
+            "eligible": 4310,
+            "valid": 4301,
+            "missing": 9,
+            "coverage": 0.9979118329466358,
+            "mae": 1.7875607939288634,
+            "mse": 3.748262872910731,
+            "rmse": 1.9360430968629625,
+            "r2": -5.65876735800934,
+            "nmad": 0.10380571677898603,
+            "median_abs_normalized_error": 0.6309465896657422,
+            "success_abs_dz_le_0.003_all": 0.0,
+            "failure_abs_dz_gt_0.003_or_missing_all": 1.0,
+            "success_abs_dz_le_0.01_all": 0.0,
+            "failure_abs_dz_gt_0.01_or_missing_all": 1.0,
+            "success_abs_dz_le_0.05_all": 0.0013921113689095127,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.9986078886310905,
+            "success_abs_dz_le_0.15_all": 0.0030162412993039443,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.9969837587006961,
+            "outlier_count_gt_0.01": 4301,
+            "outlier_fraction_gt_0.01_valid": 1.0,
+            "outlier_count_gt_0.15": 4288,
+            "outlier_fraction_gt_0.15_valid": 0.9969774471053243
+          }
+        },
+        "output": {
+          "total": 12914,
+          "json_valid": 12914,
+          "schema_valid": 12914,
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/base/SDSS/predictions.jsonl": "78d189f300a506b3694a2c53470b92a8f4e878ab075b6172746501afd04f0596",
+        "results/table2_baselines_v2/base/SDSS/metrics.json": "ab40c75435e7ead42ab872d69b61471152bef8f1a7496389e792b684a16aafde",
+        "results/table2_baselines_v2/base/SDSS/verification.json": "034776664d86d4c1d17a30f3f926fe6fda37dc3f279f1aa23b6ca30931d0a762",
+        "data/test/multisurvey_v2/sdss_spectrum/test_labels.json": "abc996f13104f4303741310fa5090daaf3cbe7ef32804ef83aaef20ba3601a47",
+        "results/table2_baselines_v2/base/SDSS/protocol.json": "92d96d82ff76e82156525a066f5a2d078ab3cd790b0af58591fedd37353300dc",
+        "results/table2_baselines_v2/base/SDSS/config.json": "e9cfe31d846205ede6564015abc62bf5ec73d2bdc3dd6f538f1d3fae525c5e40"
+      }
+    },
+    {
+      "model": "AstroCLIP + heads",
+      "model_key": "astroclip",
+      "survey": "DESI",
+      "input": "1D spectrum",
+      "metrics": {
+        "classification": {
+          "n": 14744,
+          "accuracy": 0.99633749321758,
+          "macro_f1": 0.9963396109480517,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 4687,
+              "GALAXY": 7,
+              "QSO": 3,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 14,
+              "GALAXY": 4847,
+              "QSO": 25,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 1,
+              "GALAXY": 4,
+              "QSO": 5156,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4886,
+            "valid": 4886,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.026101414006742985,
+            "mse": 0.0032928544950235833,
+            "rmse": 0.05738339912399389,
+            "r2": 0.8525704175450657,
+            "nmad": 0.014962503145798408,
+            "median_abs_normalized_error": 0.015367834727635284,
+            "success_abs_dz_le_0.003_all": 0.09762586983217356,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.9023741301678264,
+            "success_abs_dz_le_0.01_all": 0.3264428980761359,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.6735571019238641,
+            "success_abs_dz_le_0.05_all": 0.9527220630372493,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.04727793696275072,
+            "success_abs_dz_le_0.15_all": 0.9967253376995497,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.003274662300450266,
+            "outlier_count_gt_0.01": 3291,
+            "outlier_fraction_gt_0.01_valid": 0.6735571019238641,
+            "outlier_count_gt_0.15": 16,
+            "outlier_fraction_gt_0.15_valid": 0.003274662300450266
+          },
+          "QSO": {
+            "eligible": 5161,
+            "valid": 5161,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.11359255240874822,
+            "mse": 0.054873668916272864,
+            "rmse": 0.2342512943748078,
+            "r2": 0.931669175709172,
+            "nmad": 0.034807541713756274,
+            "median_abs_normalized_error": 0.025339688906321718,
+            "success_abs_dz_le_0.003_all": 0.07614803332687464,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.9238519666731254,
+            "success_abs_dz_le_0.01_all": 0.2408447975198605,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.7591552024801395,
+            "success_abs_dz_le_0.05_all": 0.754892462701027,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.24510753729897305,
+            "success_abs_dz_le_0.15_all": 0.9736485177291223,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.026351482270877736,
+            "outlier_count_gt_0.01": 3918,
+            "outlier_fraction_gt_0.01_valid": 0.7591552024801395,
+            "outlier_count_gt_0.15": 136,
+            "outlier_fraction_gt_0.15_valid": 0.026351482270877736
+          }
+        },
+        "output": {
+          "total": 14744,
+          "format": "continuous numerical heads",
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/astroclip/evaluation/DESI/predictions.json": "7df31f64c3c1285885edf0ca58b64c79963968e39f0fc5dd88c0ed8b6d328d4b",
+        "results/table2_baselines_v2/astroclip/evaluation/DESI/metrics.json": "525ffd1ccb82f9ca8493a9a1796b608df179c30c588ca6628219b1e53502817e",
+        "results/table2_baselines_v2/astroclip/evaluation/DESI/verification.json": "8b866388594ba8b034aec9033f3a3187218f30492566d667d779833d0f17576b",
+        "data/test/multisurvey_v2/final_spectrum/test_labels.json": "a77130b3ba88db7df239be2a63440e605bc3b1e4e49e37dd15aa4b71d155b55b"
+      }
+    },
+    {
+      "model": "AstroCLIP + heads",
+      "model_key": "astroclip",
+      "survey": "LAMOST",
+      "input": "1D spectrum",
+      "metrics": {
+        "classification": {
+          "n": 12565,
+          "accuracy": 0.9836848388380421,
+          "macro_f1": 0.983848428825158,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 3941,
+              "GALAXY": 9,
+              "QSO": 21,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 24,
+              "GALAXY": 4187,
+              "QSO": 70,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 23,
+              "GALAXY": 58,
+              "QSO": 4232,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4281,
+            "valid": 4281,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.026606039567300288,
+            "mse": 0.010380917724093348,
+            "rmse": 0.10188678876131757,
+            "r2": -2.215748201574844,
+            "nmad": 0.013234199045584661,
+            "median_abs_normalized_error": 0.01273903346741637,
+            "success_abs_dz_le_0.003_all": 0.11632796075683252,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.8836720392431675,
+            "success_abs_dz_le_0.01_all": 0.39523475823405746,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.6047652417659425,
+            "success_abs_dz_le_0.05_all": 0.9495444989488437,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.050455501051156273,
+            "success_abs_dz_le_0.15_all": 0.9876197150198551,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.012380284980144826,
+            "outlier_count_gt_0.01": 2589,
+            "outlier_fraction_gt_0.01_valid": 0.6047652417659425,
+            "outlier_count_gt_0.15": 53,
+            "outlier_fraction_gt_0.15_valid": 0.012380284980144826
+          },
+          "QSO": {
+            "eligible": 4313,
+            "valid": 4313,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.24471352208202385,
+            "mse": 0.18118530051850545,
+            "rmse": 0.42565866667848484,
+            "r2": 0.6240096005100898,
+            "nmad": 0.0704242561201472,
+            "median_abs_normalized_error": 0.04893617676456248,
+            "success_abs_dz_le_0.003_all": 0.04080686297240899,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.959193137027591,
+            "success_abs_dz_le_0.01_all": 0.12960816137259448,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.8703918386274055,
+            "success_abs_dz_le_0.05_all": 0.5091583584511941,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.49084164154880594,
+            "success_abs_dz_le_0.15_all": 0.8089496869928124,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.19105031300718758,
+            "outlier_count_gt_0.01": 3754,
+            "outlier_fraction_gt_0.01_valid": 0.8703918386274055,
+            "outlier_count_gt_0.15": 824,
+            "outlier_fraction_gt_0.15_valid": 0.19105031300718758
+          }
+        },
+        "output": {
+          "total": 12565,
+          "format": "continuous numerical heads",
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/astroclip/evaluation/LAMOST/predictions.json": "905513381faa8b5315db9a6f8d502f64ac9db54ceccb3b680c1991e135cc166a",
+        "results/table2_baselines_v2/astroclip/evaluation/LAMOST/metrics.json": "e66db1a480ad3948b11eca8759893a0588ed168f07d7c70223e5b8347ec2144e",
+        "results/table2_baselines_v2/astroclip/evaluation/LAMOST/verification.json": "f043d689d2ed330efe133966b0cd40a094b007f90a9e74fc82464da6749b96a9",
+        "data/test/multisurvey_v2/lamost_paired_spectrum/test_labels.json": "5593b833d17c4dd62c551183f41785cccd93d32847b3ee7bf4e04bc67b0db645"
+      }
+    },
+    {
+      "model": "AstroCLIP + heads",
+      "model_key": "astroclip",
+      "survey": "SDSS",
+      "input": "1D spectrum",
+      "metrics": {
+        "classification": {
+          "n": 12914,
+          "accuracy": 0.9406070930772805,
+          "macro_f1": 0.9410473794215856,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 4098,
+              "GALAXY": 40,
+              "QSO": 164,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 12,
+              "GALAXY": 3758,
+              "QSO": 532,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 2,
+              "GALAXY": 17,
+              "QSO": 4291,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4302,
+            "valid": 4302,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.18494494881592582,
+            "mse": 0.12033657668945463,
+            "rmse": 0.3468956279480251,
+            "r2": -0.9351828841587382,
+            "nmad": 0.09903135575284723,
+            "median_abs_normalized_error": 0.07903497043979375,
+            "success_abs_dz_le_0.003_all": 0.0697350069735007,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.9302649930264993,
+            "success_abs_dz_le_0.01_all": 0.19479311947931194,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.805206880520688,
+            "success_abs_dz_le_0.05_all": 0.3893537889353789,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.6106462110646211,
+            "success_abs_dz_le_0.15_all": 0.7831241283124128,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.21687587168758718,
+            "outlier_count_gt_0.01": 3464,
+            "outlier_fraction_gt_0.01_valid": 0.805206880520688,
+            "outlier_count_gt_0.15": 933,
+            "outlier_fraction_gt_0.15_valid": 0.21687587168758718
+          },
+          "QSO": {
+            "eligible": 4310,
+            "valid": 4310,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.1670784513318595,
+            "mse": 0.094459990248558,
+            "rmse": 0.30734344022373083,
+            "r2": 0.8319486651509362,
+            "nmad": 0.04392721630491105,
+            "median_abs_normalized_error": 0.031496370093243,
+            "success_abs_dz_le_0.003_all": 0.053132250580046406,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.9468677494199536,
+            "success_abs_dz_le_0.01_all": 0.1965197215777262,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.8034802784222738,
+            "success_abs_dz_le_0.05_all": 0.6642691415313225,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.3357308584686775,
+            "success_abs_dz_le_0.15_all": 0.9097447795823665,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.09025522041763341,
+            "outlier_count_gt_0.01": 3463,
+            "outlier_fraction_gt_0.01_valid": 0.8034802784222738,
+            "outlier_count_gt_0.15": 389,
+            "outlier_fraction_gt_0.15_valid": 0.09025522041763341
+          }
+        },
+        "output": {
+          "total": 12914,
+          "format": "continuous numerical heads",
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/astroclip/evaluation/SDSS/predictions.json": "5ab08111e45f2c3f8f43ebe0540041b2c524b7cd75a60a32e3a847aa3182956d",
+        "results/table2_baselines_v2/astroclip/evaluation/SDSS/metrics.json": "caaa72329df85ab0ee349cd12d33c938e4a5aeb4d6a46c1afa380cd2f35041a4",
+        "results/table2_baselines_v2/astroclip/evaluation/SDSS/verification.json": "add62bcc5973c8b644291cf60d2329bdb7aa8c25bfc6276504722f1178e6fc85",
+        "data/test/multisurvey_v2/sdss_spectrum/test_labels.json": "abc996f13104f4303741310fa5090daaf3cbe7ef32804ef83aaef20ba3601a47"
+      }
+    },
+    {
+      "model": "AION + heads",
+      "model_key": "aion",
+      "survey": "DESI",
+      "input": "1D spectrum",
+      "metrics": {
+        "classification": {
+          "n": 14744,
+          "accuracy": 0.9962018448182312,
+          "macro_f1": 0.9962199695714183,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 4688,
+              "GALAXY": 7,
+              "QSO": 2,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 11,
+              "GALAXY": 4851,
+              "QSO": 24,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 0,
+              "GALAXY": 12,
+              "QSO": 5149,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4886,
+            "valid": 4886,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.016004751734562388,
+            "mse": 0.0009412047498365543,
+            "rmse": 0.030679060445791922,
+            "r2": 0.9578598375717144,
+            "nmad": 0.01195152447521657,
+            "median_abs_normalized_error": 0.008049632122952191,
+            "success_abs_dz_le_0.003_all": 0.1987310683585755,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.8012689316414244,
+            "success_abs_dz_le_0.01_all": 0.5935325419566108,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.4064674580433893,
+            "success_abs_dz_le_0.05_all": 0.9770773638968482,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.022922636103151862,
+            "success_abs_dz_le_0.15_all": 0.9973393368808842,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.002660663119115841,
+            "outlier_count_gt_0.01": 1986,
+            "outlier_fraction_gt_0.01_valid": 0.4064674580433893,
+            "outlier_count_gt_0.15": 13,
+            "outlier_fraction_gt_0.15_valid": 0.002660663119115841
+          },
+          "QSO": {
+            "eligible": 5161,
+            "valid": 5161,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.050916868273681144,
+            "mse": 0.030588478094829653,
+            "rmse": 0.17489562057075544,
+            "r2": 0.9619100387617454,
+            "nmad": 0.013918368542692466,
+            "median_abs_normalized_error": 0.009410413325731247,
+            "success_abs_dz_le_0.003_all": 0.18446037589614417,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.8155396241038558,
+            "success_abs_dz_le_0.01_all": 0.5252857973260996,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.4747142026739004,
+            "success_abs_dz_le_0.05_all": 0.9509784925402054,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.04902150745979461,
+            "success_abs_dz_le_0.15_all": 0.9926370858360782,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.007362914163921721,
+            "outlier_count_gt_0.01": 2450,
+            "outlier_fraction_gt_0.01_valid": 0.4747142026739004,
+            "outlier_count_gt_0.15": 38,
+            "outlier_fraction_gt_0.15_valid": 0.007362914163921721
+          }
+        },
+        "output": {
+          "total": 14744,
+          "format": "continuous numerical heads",
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/aion/evaluation/DESI/predictions.json": "87419efed102413ff0a769acc119f1163f00545f8e875b5113b9b38786a89bb7",
+        "results/table2_baselines_v2/aion/evaluation/DESI/metrics.json": "fd785c58c7f40aba0465a2d1b326e6a4822686b779549c2ab0015f5824edfbd1",
+        "results/table2_baselines_v2/aion/evaluation/DESI/verification.json": "1fc8b0a7a2281fa4d58fe85fc9ae622436a9b853dcdd11d341272d0aefbf244f",
+        "data/test/multisurvey_v2/final_spectrum/test_labels.json": "a77130b3ba88db7df239be2a63440e605bc3b1e4e49e37dd15aa4b71d155b55b"
+      }
+    },
+    {
+      "model": "AION + heads",
+      "model_key": "aion",
+      "survey": "LAMOST",
+      "input": "1D spectrum",
+      "metrics": {
+        "classification": {
+          "n": 12565,
+          "accuracy": 0.9816155988857939,
+          "macro_f1": 0.9818347073317953,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 3941,
+              "GALAXY": 13,
+              "QSO": 17,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 23,
+              "GALAXY": 4173,
+              "QSO": 85,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 22,
+              "GALAXY": 71,
+              "QSO": 4220,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4281,
+            "valid": 4281,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.020567977996321988,
+            "mse": 0.007430879030627711,
+            "rmse": 0.0862025465437519,
+            "r2": -1.3019001319508394,
+            "nmad": 0.009738005959564913,
+            "median_abs_normalized_error": 0.0070867525216295815,
+            "success_abs_dz_le_0.003_all": 0.21677178229385657,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.7832282177061434,
+            "success_abs_dz_le_0.01_all": 0.6549871525344546,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.34501284746554545,
+            "success_abs_dz_le_0.05_all": 0.9528147629058631,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.047185237094136884,
+            "success_abs_dz_le_0.15_all": 0.9817799579537492,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.018220042046250877,
+            "outlier_count_gt_0.01": 1477,
+            "outlier_fraction_gt_0.01_valid": 0.34501284746554545,
+            "outlier_count_gt_0.15": 78,
+            "outlier_fraction_gt_0.15_valid": 0.018220042046250877
+          },
+          "QSO": {
+            "eligible": 4313,
+            "valid": 4313,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.14479038312146103,
+            "mse": 0.12330851911803987,
+            "rmse": 0.3511531277349525,
+            "r2": 0.7441137927247815,
+            "nmad": 0.026105504972864534,
+            "median_abs_normalized_error": 0.017571823812977456,
+            "success_abs_dz_le_0.003_all": 0.10364015766287966,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.8963598423371203,
+            "success_abs_dz_le_0.01_all": 0.3317876188268027,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.6682123811731973,
+            "success_abs_dz_le_0.05_all": 0.7618826802689543,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.23811731973104566,
+            "success_abs_dz_le_0.15_all": 0.893113841873406,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.10688615812659402,
+            "outlier_count_gt_0.01": 2882,
+            "outlier_fraction_gt_0.01_valid": 0.6682123811731973,
+            "outlier_count_gt_0.15": 461,
+            "outlier_fraction_gt_0.15_valid": 0.10688615812659402
+          }
+        },
+        "output": {
+          "total": 12565,
+          "format": "continuous numerical heads",
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/aion/evaluation/LAMOST/predictions.json": "e046bfd2791aaac3c8f8973be1e9f629abd23038abd3c43767ab4666dd952cb6",
+        "results/table2_baselines_v2/aion/evaluation/LAMOST/metrics.json": "cf5ca3803bca522808ba9660a244578ba95cd6537484e973323407319e5aaca8",
+        "results/table2_baselines_v2/aion/evaluation/LAMOST/verification.json": "5a231c89c9f052e498ce17a057c03281812640f7eed6e4d2015d555dd4195e50",
+        "data/test/multisurvey_v2/lamost_paired_spectrum/test_labels.json": "5593b833d17c4dd62c551183f41785cccd93d32847b3ee7bf4e04bc67b0db645"
+      }
+    },
+    {
+      "model": "AION + heads",
+      "model_key": "aion",
+      "survey": "SDSS",
+      "input": "1D spectrum",
+      "metrics": {
+        "classification": {
+          "n": 12914,
+          "accuracy": 0.979015022456249,
+          "macro_f1": 0.9790831604128449,
+          "unparsed": 0,
+          "confusion": {
+            "STAR": {
+              "STAR": 4241,
+              "GALAXY": 7,
+              "QSO": 54,
+              "INVALID": 0
+            },
+            "GALAXY": {
+              "STAR": 8,
+              "GALAXY": 4113,
+              "QSO": 181,
+              "INVALID": 0
+            },
+            "QSO": {
+              "STAR": 1,
+              "GALAXY": 20,
+              "QSO": 4289,
+              "INVALID": 0
+            }
+          }
+        },
+        "redshift_by_class": {
+          "GALAXY": {
+            "eligible": 4302,
+            "valid": 4302,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.051304797311851634,
+            "mse": 0.01249716165340868,
+            "rmse": 0.11179070468249441,
+            "r2": 0.7990279099042983,
+            "nmad": 0.020163221337868086,
+            "median_abs_normalized_error": 0.013642214121009225,
+            "success_abs_dz_le_0.003_all": 0.14318921431892143,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.8568107856810786,
+            "success_abs_dz_le_0.01_all": 0.4088795908879591,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.5911204091120409,
+            "success_abs_dz_le_0.05_all": 0.8356578335657834,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.16434216643421665,
+            "success_abs_dz_le_0.15_all": 0.9514179451417946,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.048582054858205485,
+            "outlier_count_gt_0.01": 2543,
+            "outlier_fraction_gt_0.01_valid": 0.5911204091120409,
+            "outlier_count_gt_0.15": 209,
+            "outlier_fraction_gt_0.15_valid": 0.048582054858205485
+          },
+          "QSO": {
+            "eligible": 4310,
+            "valid": 4310,
+            "missing": 0,
+            "coverage": 1.0,
+            "mae": 0.06930632821175162,
+            "mse": 0.035967603283357664,
+            "rmse": 0.18965126755009487,
+            "r2": 0.936010963719297,
+            "nmad": 0.01807957354432273,
+            "median_abs_normalized_error": 0.012362583898139747,
+            "success_abs_dz_le_0.003_all": 0.13526682134570767,
+            "failure_abs_dz_gt_0.003_or_missing_all": 0.8647331786542923,
+            "success_abs_dz_le_0.01_all": 0.42645011600928073,
+            "failure_abs_dz_gt_0.01_or_missing_all": 0.5735498839907193,
+            "success_abs_dz_le_0.05_all": 0.9164733178654292,
+            "failure_abs_dz_gt_0.05_or_missing_all": 0.08352668213457076,
+            "success_abs_dz_le_0.15_all": 0.9793503480278423,
+            "failure_abs_dz_gt_0.15_or_missing_all": 0.020649651972157772,
+            "outlier_count_gt_0.01": 2472,
+            "outlier_fraction_gt_0.01_valid": 0.5735498839907193,
+            "outlier_count_gt_0.15": 89,
+            "outlier_fraction_gt_0.15_valid": 0.020649651972157772
+          }
+        },
+        "output": {
+          "total": 12914,
+          "format": "continuous numerical heads",
+          "truncated": 0
+        }
+      },
+      "source_hashes": {
+        "results/table2_baselines_v2/aion/evaluation/SDSS/predictions.json": "245854e02e9c14ed38aee9ff7b25eaf98b521b494c80f82aeed49139cc7635cc",
+        "results/table2_baselines_v2/aion/evaluation/SDSS/metrics.json": "1f4f5c6706142ba8b2d39b99800f0164843d20926345012724c580caf590ef8d",
+        "results/table2_baselines_v2/aion/evaluation/SDSS/verification.json": "27d7f349938c7cf2fdd50a990c49ed8f0dac7c313007748d0f404e5076776b90",
+        "data/test/multisurvey_v2/sdss_spectrum/test_labels.json": "abc996f13104f4303741310fa5090daaf3cbe7ef32804ef83aaef20ba3601a47"
+      }
+    }
+  ]
+}

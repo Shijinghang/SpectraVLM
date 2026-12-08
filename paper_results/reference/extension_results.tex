@@ -1,0 +1,25 @@
+% Values independently recounted from the frozen explanatory-output responses.
+\begin{table}[htbp]
+\centering
+\caption{Performance on BAL and changing-look identification.}
+\label{tab:extension_results}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\hline\hline
+Task & Input condition & $N$ & Accuracy & Precision & Recall & F1 \\
+ & & & (\%) & (\%) & (\%) & (\%) \\
+\hline
+BAL & Quasar class & 500 & 92.00 & 87.50 & 98.00 & 92.45 \\
+ & Class + reference redshift & 500 & 92.20 & 87.81 & 98.00 & 92.63 \\
+ & Predicted class/redshift history & 500 & 93.00 & 90.57 & 96.00 & 93.20 \\
+Changing-look & Paired spectra + redshift & 78 & 75.64 & 91.67 & 56.41 & 69.84 \\
+\hline
+\end{tabular*}
+\tablecomments{All conditions request evidence and an explanation with
+the decision. Precision, recall, and F1 refer to the positive class:
+BAL or changing-look, respectively. The same 500 BAL objects are used
+in all three conditions. For changing-look, $N$ counts spectral pairs
+and the tabulated metrics assess detection; the joint accuracy for
+detection and transition direction is 65.38\%.}
+\end{table}

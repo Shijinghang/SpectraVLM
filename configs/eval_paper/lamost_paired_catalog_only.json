@@ -1,0 +1,23 @@
+{
+  "model": "models/Qwen3.5-9B",
+  "data": "data/test/multisurvey_v2/lamost_paired_catalog_only",
+  "gpus": "0,1,2,3",
+  "world_size": 4,
+  "max_sequence_length": 4096,
+  "seed": 20261018,
+  "evaluation_batch_size": 192,
+  "max_new_tokens": 64,
+  "model_name": "multisurvey_v2_all_epoch3",
+  "model_type": "qwen3_5",
+  "enable_thinking": false,
+  "require_fast_kernels": true,
+  "fla_a100_conservative_autotune": true,
+  "output": "results/reproduced/lamost_paired_catalog_only",
+  "checkpoint": "models/SpectraVLM-9B",
+  "direct_prediction": true,
+  "render_policy": "native_flux_sigma12_margin02_no_markers_v1",
+  "input_modality": "catalog_only",
+  "output_schema": "direct",
+  "attention_implementation": "flash_attention_2",
+  "scope": "Frozen v2 inputs and labels; full-task mixed training. Per-budget validation selection only. Original predictions retained. SDSS main-task transfer; separate SDSS changing-look objects are supervised. Extension task scores do not certify evidence correctness."
+}
