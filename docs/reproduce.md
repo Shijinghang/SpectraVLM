@@ -12,10 +12,14 @@ python paper_results/support/build_main_results_table.py
 
 Generated tables go to `results/paper_reproduction/`. The [reference tables](../paper_results/reference/) are the manuscript snapshots. Main-task redshift statistics restrict the sample to correctly classified galaxies or quasars with a numerical redshift. Classification uses the entire evaluation cohort. The generic runtime scorer `scripts/score.py` also computes unconditioned redshift statistics for verification.
 
-For source-level verification, obtain the companion dataset snapshot. From the code checkout, run:
+For source-level verification, download the frozen reproducibility snapshot at commit `9c32670fbfcb8ef4f9ec813382d92f415baa7c88`. The dataset's default branch is the sample distribution. From the code checkout, run:
 
 ```bash
-python scripts/prepare_dataset.py /path/to/dataset-snapshot --skip-images --skip-specialists
+hf download sjh11/SpectraVLM-Data --repo-type dataset \
+  --revision 9c32670fbfcb8ef4f9ec813382d92f415baa7c88 \
+  --include image_shards.json 'data/test/**' 'results/**' \
+  --local-dir ../spectravlm-artifacts
+python scripts/prepare_dataset.py ../spectravlm-artifacts --skip-images --skip-specialists
 ```
 
 This installs the original labels and predictions, public metadata, and the evaluation-time parser snapshot under the paths below.
@@ -38,7 +42,7 @@ The paper's [extension metrics](../paper_results/reference/extension_metrics.jso
 
 ## Training and benchmark inference
 
-For training and new inference, run the preparation command without the skip options. It installs the original JSON, token checks and numeric baselines, then verifies and extracts the image archives under `data/images/`. See the [data guide](data.md).
+For training and new inference, download the same fixed revision without the `--include` filter and run the preparation command without the skip options. It installs the original JSON, token checks and numeric baselines, then verifies and extracts the image archives under `data/images/`. See the [data guide](data.md).
 
 For the paper configuration, install the compatible FlashAttention 2 build as well as `flash-linear-attention==0.4.0` and `causal-conv1d==1.5.3.post1`. The manuscript used FlashAttention 2.7.4.post1 with PyTorch 2.6.0/CUDA 12.4 on A100 GPUs. The single-example inference command in the README uses PyTorch SDPA.
 

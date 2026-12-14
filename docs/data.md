@@ -10,6 +10,8 @@ The frozen training split has 86,430 QA pairs across 59,519 object groups. The v
 | BAL | 500 QSO spectra under three prompt conditions |
 | Changing-look | 78 pairs with additional reversal and same-epoch controls |
 
+The [sample dataset](https://huggingface.co/datasets/sjh11/SpectraVLM-Data) provides train, validation and test Parquet files. The test split has one row per distinct request, and `evaluation_views` selects each manuscript protocol. The [reproduction guide](reproduce.md) pins the artifact snapshot used by the scripts in this repository.
+
 ## Local layout
 
 `data/train/multisurvey_v2_all/` contains the frozen `train.json`, `val.json`, report, input/source manifests and token verification. A training record stores identifiers, task, modality, images, student messages including the supervised assistant response, and provenance. A benchmark view in `data/test/multisurvey_v2/` keeps test inputs and reference labels in separate files. `data/images/` holds content-addressed plots. See [the evaluation configs](../configs/eval_paper/) for the exact view used in each condition.

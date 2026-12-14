@@ -31,7 +31,7 @@ python scripts/predict.py --images examples/desi_quasar.png \
 
 The DESI example is an illustrative training spectrum. Expect a `QSO` classification and a redshift near 4.08. For image and catalog inference, pass both `--images` and `--messages`. For catalog-only inference, supply a conversation with the measurements in the user turn. For two-epoch inference, list the images in chronological order, unless the evaluation explicitly reverses their order, and supply the changing-look conversation.
 
-See the [reproduction guide](docs/reproduce.md) for data layout, training, benchmark inference, and rebuilding the manuscript tables. The [data guide](docs/data.md) documents the corpus and survey sources.
+Browse the [training, validation and test samples](https://huggingface.co/datasets/sjh11/SpectraVLM-Data). See the [reproduction guide](docs/reproduce.md) for data layout, training, benchmark inference, and rebuilding the manuscript tables. The [data guide](docs/data.md) documents the corpus and survey sources.
 
 ## Citation and licensing
 
